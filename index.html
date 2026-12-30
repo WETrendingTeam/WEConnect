@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#17132d">
+  <title>WE CONNECT — One world. Many fans. One connection.</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="WE CONNECT home"><span class="brand-mark">W</span><span>WE <b>CONNECT</b></span></a>
+    <nav><a href="#games">Games</a><a href="#about">About</a></nav>
+    <span class="edition">WESTIE EDITION</span>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">THE WESTIE PLAYGROUND</p>
+        <h1>One world.<br><em>Many fans.</em><br>One connection.</h1>
+        <p class="hero-text">A fun place for Westies to test their WilliamEst knowledge, revisit favourite moments and play.</p>
+        <a class="primary-btn" href="#games">Explore the games <span>↗</span></a>
+      </div>
+      <div class="hero-art" aria-label="Decorative fan-themed illustration">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="spark s1">✦</div><div class="spark s2">✧</div><div class="spark s3">✦</div>
+        <div class="center-disc"><span class="disc-small">WELCOME</span><strong>WESTIES</strong><span class="disc-heart">♡</span></div>
+        <div class="bubble bubble-top">PLAY</div><div class="bubble bubble-bottom">CONNECT</div>
+      </div>
+    </section>
+
+    <section class="welcome-strip">
+      <div><span class="live-dot"></span> MADE FOR WESTIES</div>
+      <p>William • Est • Wesley • Westies</p>
+    </section>
+
+    <section class="section" id="games">
+      <div class="section-heading">
+        <div><p class="eyebrow">PICK YOUR CHALLENGE</p><h2>Let the games begin.</h2></div>
+        <p class="section-note">No sign-up. Just choose a game and have fun.</p>
+      </div>
+      <div class="game-grid">
+        <button class="game-card featured" data-game="trivia"><span class="game-icon">🧠</span><span class="game-type">KNOW YOUR LORE</span><strong>WilliamEst Trivia</strong><small>How much do you know?</small><span class="card-arrow">↗</span></button>
+        <button class="game-card" data-game="fourpics"><span class="game-icon">🧩</span><span class="game-type">PICTURE PUZZLE</span><strong>4 Pics, 1 Word</strong><small>Find the connection.</small><span class="card-arrow">↗</span></button>
+        <button class="game-card" data-game="dates"><span class="game-icon">📅</span><span class="game-type">DATES & MOMENTS</span><strong>Date Master</strong><small>Remember the special days.</small><span class="card-arrow">↗</span></button>
+        <button class="game-card" data-game="gifts"><span class="game-icon">🎁</span><span class="game-type">SPECIAL GESTURES</span><strong>Gift Detective</strong><small>Who gave what?</small><span class="card-arrow">↗</span></button>
+        <button class="game-card" data-game="quotes"><span class="game-icon">💬</span><span class="game-type">WHO SAID IT?</span><strong>Quote Challenge</strong><small>Know the voice?</small><span class="card-arrow">↗</span></button>
+        <button class="game-card" data-game="songs"><span class="game-icon">🎵</span><span class="game-type">MUSIC ROUND</span><strong>Guess the Song</strong><small>Test your music memory.</small><span class="card-arrow">↗</span></button>
+        <button class="game-card" data-game="scenes"><span class="game-icon">🎬</span><span class="game-type">SCREEN & STORY</span><strong>Complete the Scene</strong><small>Remember the moments.</small><span class="card-arrow">↗</span></button>
+        <button class="game-card" data-game="ultimate"><span class="game-icon">🏆</span><span class="game-type">FOR THE OG WESTIES</span><strong>Westie Ultimate Quiz</strong><small>Ready for the hard level?</small><span class="card-arrow">↗</span></button>
+      </div>
+    </section>
+
+    <section class="mascot-section" id="about">
+      <div class="mascot-badge">✦ OUR LITTLE MASCOT ✦</div>
+      <div class="mascot-face">🐣</div>
+      <div><p class="eyebrow">A SPECIAL MEMBER OF THE FAMILY</p><h2>And of course… Wesley!</h2><p>WilliamEst's fandom son and Westies' mascot has a place in our games too. Expect Wesley lore, fun questions and plenty of mascot moments.</p></div>
+    </section>
+
+    <section class="note"><span>✧</span><p><b>Built on fandom love, not rumours.</b><br>Questions will be based on publicly shared information and established fandom knowledge. Unconfirmed claims stay out of the quiz.</p></section>
+  </main>
+
+  <footer><a class="brand" href="#"><span class="brand-mark">W</span><span>WE <b>CONNECT</b></span></a><p>ONE WORLD. MANY FANS. ONE CONNECTION.</p><small>WilliamEst • Wesley • Westies</small></footer>
+
+  <div class="modal-backdrop" id="modal" hidden>
+    <section class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="close-btn" id="close" aria-label="Close game">×</button>
+      <p class="eyebrow" id="modal-kicker">WESTIE GAME</p>
+      <h2 id="modal-title">Game title</h2>
+      <div id="game-content"></div>
+    </section>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
